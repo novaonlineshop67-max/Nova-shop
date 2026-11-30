@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0A0E2B">
+<link rel="icon" href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAYEBQYFBAYGBQYHBwYIChAKCgkJChQODwwQFxQYGBcUFhYaHSUfGhsjHBYWICwgIyYnKSopGR8tMC0oMCUoKSj/2wBDAQcHBwoIChMKChMoGhYaKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCgoKCj/wAARCABAAEADASIAAhEBAxEB/8QAHAAAAgIDAQEAAAAAAAAAAAAABAYDBQECBwgA/8QANRAAAgEDAgIHBgUFAQAAAAAAAQIDAAQRBRIhMQYTIkFRYXEVMkJikaEHFDOisSMlUoHB8P/EABkBAQADAQEAAAAAAAAAAAAAAAEAAgMEBf/EACERAAICAgICAwEAAAAAAAAAAAABAhEhMQMEQVETIoHw/9oADAMBAAIRAxEAPwDzaK2AzWqjOMUbZ2rzyKiKWZjgADjXoGDMC3kEauV7LcjRdlpk97cLFBGS7cAKvIYbDTLeNtQk61iMpGvaz5gAjI8yQvgWqSPpZJanOnWiW4HI7yp/Zt/k0Rk3pWVksbKDUNJuLGdoZ0KyLzFByQnuU+dNknS2a6b+4Wq3A5k7yx/fu/5RsL6TqVm4tY0ilHFs8No+YEnA+YEr47aXKnlUMI4yxBeEgZqBlxTdqGkrGjsFZGTgQaXLxe/GDVnEsQQoWYYpggZNNsHuJFDSMNoU8mJzgHywCT5AD4qqtLjBmXd38qI12TrJ7aJfdwz48yxUfZFrOS0hXsFJmup2lmZpJZDuLHm3/vCugdH9CttP1Cx1XVrmxmy3XJYQqzNMwGVQKF24LYBGfGguhOi29xcWzXbrGkr7UycZwMk58Puaal1MaXqsp0xVgcy9RHcsv6C+I8GPjXb1owcmn4VnN2eDl5IpQe/78I9d6HRHWZ7m/s5LI3S/mFs49u+NmXO1k+BN+eJwcchSVqmlTaXL1yboJYpSmMgFG8j3+ddPj16z0bo1fyQ6jDdagbsHEv6xV1wT82CM7u4Ma5P0h1SW/kBdlUHdtJOAPH/ZPeedYfI+S21SO59ePHHDDvaBv9I2qFUrkYHwkc1HlggjwBI+GlK9btEeFGaBMRJcxk9kqr48wwX+Hag9TCibsnPjWKdfUzeVZLp04jkGa21RiJoZRyAaPPoxYfZhVbG+0jjVixW4tirEDlk/4kcj6cSD5HyqSemCH78N59CvOj/SCLpJdrabGtY7O4LAm3kkdwZNme0gwu/GSFORTtcab0ROt3EVkmizaP7SuYtUupdU6uTT7dcdU0A3jfwywbD7m7OBXniRWjdkkXDCn0a4TFCvU6HI6xRxBpZl7OEdQVG0BP1Ptk8eNVnOazHJZU9sbbfTuiOq2Ol3a39la+2OogaF7jadM6nc15MQTzZUXYpzkykAcBSf+KllokOpWeo9FZrJtJ1CEt1FrM0gtpUO107YD4PZYFgM7jjlW8vSOd7WRoU0YGaHZ/VmQlFyTsC7R2RxCqc4zzPCkJFaR1WMEseA8aYzm8ywMn4TLDR+DTueWFT6sGP2U0NeNukJqwt3itLR1Zd5ZSEb5jjLfQADy499VMrbmqLdlH6IxRFvOY2GDUHdWKgFvHbC9j7CqQvJScY9D3enKhpNMmQ+5KPVM/cZoWOV4/dYj0NSreTD42+tFehslh02aQ8FkI8kx9ziiXtxZIOsVRu+EHOfU9/pyoH83Nj32+tQvK7+8xPqalN7JZLczmRiSaHr7FZ7qQP/2Q==">
+<title>Nova Shop · เกมพาสและไอเทม Roblox</title>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@500;700;800&family=Noto+Sans+Thai:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0A0E2B;--ink:#EEF0FF;--mut:#A9B0E0;--gold:#E8C06A;--edge:#2E3790;--grad:linear-gradient(135deg,#3F6BEA,#7C3FE0);--logo:url("data:image/jpeg;base64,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")}
+*{box-sizing:border-box;margin:0}
+body{font:400 16px/1.6 'Noto Sans Thai',sans-serif;color:var(--ink);background:radial-gradient(700px 420px at 85% -5%,rgba(155,92,255,.28),transparent 70%),radial-gradient(600px 380px at -5% 30%,rgba(91,140,255,.22),transparent 70%),radial-gradient(1px 1px at 20px 30px,#fff,transparent),radial-gradient(1.5px 1.5px at 95px 85px,#E8C06A,transparent),radial-gradient(1px 1px at 150px 20px,#cbd5ff,transparent),var(--bg);background-size:auto,auto,180px 120px,180px 120px,180px 120px}
+h1,h2,h3,button,.price{font-family:Kanit,sans-serif}
+button{cursor:pointer;font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:rgba(10,14,43,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--edge)}
+.bar{max-width:1100px;margin:auto;padding:10px 16px;display:flex;justify-content:space-between;align-items:center}
+.brand{display:flex;align-items:center;gap:10px;font:800 1.35rem Kanit;letter-spacing:.04em;cursor:pointer;user-select:none}
+.brand em{font-style:normal;color:var(--gold)}
+.logo{width:44px;height:44px;border-radius:50%;background:var(--logo) center/125% no-repeat;box-shadow:0 0 0 1.5px var(--gold),0 0 18px rgba(155,92,255,.5);flex:none}
+.logo.big{width:clamp(170px,32vw,300px);height:auto;aspect-ratio:1;justify-self:center;box-shadow:0 0 0 2px var(--gold),0 0 60px rgba(155,92,255,.55);animation:float 5s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-8px)}}
+.btn,.pill{background:transparent;border:1px solid var(--gold);border-radius:999px;padding:7px 16px;font-weight:600;transition:transform .12s,background .15s,filter .15s}
+.btn:hover,.pill:hover{background:rgba(232,192,106,.14)}
+.btn:active,.pill:active{transform:scale(.96)}
+.pink{background:var(--grad);border-color:transparent;color:#fff}
+.pink:hover{background:var(--grad);filter:brightness(1.12)}
+.pill.on,.pill.on:hover{background:linear-gradient(135deg,#F3D58B,#D9A93F);border-color:transparent;color:#1a1440}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+main{max-width:1100px;margin:auto;padding:16px 16px 60px}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:center;padding:24px 0 30px}
+h1{font-size:clamp(2rem,6vw,3.5rem);line-height:1.15;font-weight:800}
+.hero p{margin-top:12px;max-width:34ch;color:var(--mut)}
+.steps{margin-top:18px;background:rgba(255,255,255,.05);border:1px solid var(--edge);border-radius:16px;padding:14px 20px 14px 40px;font:600 1.05rem Kanit;max-width:360px}
+.steps li{display:list-item;border:0;padding:2px 0}
+.steps li::marker{color:var(--gold)}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
+.card{background:linear-gradient(160deg,#171D55,#0F1440);border:1px solid var(--edge);border-radius:18px;padding:14px;display:flex;flex-direction:column;gap:8px;transition:transform .15s,border-color .15s,box-shadow .15s}
+.card:hover{transform:translateY(-3px);border-color:var(--gold);box-shadow:0 10px 30px rgba(155,92,255,.3)}
+.pic{height:130px;background:radial-gradient(circle at 50% 40%,#3b3f9e,#161a52);border-radius:12px;display:grid;place-items:center;font-size:3rem;overflow:hidden}
+.pic img{width:100%;height:100%;object-fit:cover}
+.card h3{font-size:1.1rem;line-height:1.3}
+.card p{font-size:.9rem;flex:1;color:var(--mut)}
+.foot{display:flex;justify-content:space-between;align-items:center}
+.price{font-size:1.4rem;font-weight:800;color:var(--gold)}
+small,.note{font-size:.85rem;color:var(--mut)}
+dialog{background:#101542;color:var(--ink);border:1px solid var(--gold);border-radius:20px;box-shadow:0 20px 60px rgba(0,0,0,.6),0 0 40px rgba(155,92,255,.25);padding:20px;width:min(560px,94vw);max-height:90vh;margin:auto}
+#adminD{width:min(720px,96vw)}
+dialog::backdrop{background:rgba(4,6,24,.7)}
+dialog ul{list-style:none;padding:0}
+li{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-bottom:1px dashed var(--edge)}
+.qty{display:flex;gap:8px;align-items:center}.qty button{width:28px;height:28px;border:1px solid var(--gold);border-radius:8px;background:transparent}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}.sp{justify-content:space-between;align-items:center}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+label{display:block;font-weight:600;font-size:.9rem}
+input,select,textarea{width:100%;font:inherit;color:var(--ink);padding:9px 12px;border:1px solid var(--edge);border-radius:12px;background:#0A0E2B;margin:4px 0 10px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(232,192,106,.25)}
+.panel{border:1px solid var(--edge);border-radius:16px;padding:14px;margin:14px 0;background:rgba(255,255,255,.03)}
+.bank{background:rgba(232,192,106,.07);border:1px solid rgba(232,192,106,.45);border-radius:14px;padding:12px;margin:12px 0}
+.bank img{width:170px;max-width:100%;display:block;margin:8px 0;border-radius:10px;border:1px solid var(--gold)}
+.total{display:flex;justify-content:space-between;font:800 1.3rem Kanit;margin-top:10px;color:var(--gold)}
+#toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--gold);color:#1a1440;font-weight:600;padding:10px 18px;border-radius:12px;z-index:99;display:none;max-width:90vw;animation:rise .25s ease-out}
+@keyframes rise{from{opacity:0;transform:translate(-50%,12px)}}
+dialog[open]{animation:pop .24s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.96)}}
+dialog[open]::backdrop{animation:fade .24s}
+@keyframes fade{from{opacity:0}}
+.bump{animation:bump .35s}
+@keyframes bump{40%{transform:scale(1.15) rotate(-2deg)}}
+@media(max-width:720px){.hero{grid-template-columns:1fr}.logo.big{order:-1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Nova shop Theme & Tactile Press Animations */
+.btn,
+.pill,
+.qty button {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  color: var(--ink);
+  background: rgba(15, 20, 64, 0.55);
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  padding: 7px 16px;
+  font-weight: 600;
+  transition:
+    transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+    background 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+.btn:hover:not(:disabled),
+.pill:hover:not(:disabled),
+.qty button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  background: rgba(232, 192, 106, 0.16);
+  box-shadow: 0 6px 18px rgba(124, 63, 224, 0.28), 0 0 12px rgba(232, 192, 106, 0.22);
+}
+
+.btn:active:not(:disabled),
+.pill:active:not(:disabled),
+.qty button:active:not(:disabled) {
+  transform: scale(0.92) translateY(1px);
+  box-shadow: 0 2px 8px rgba(4, 6, 24, 0.55), inset 0 2px 6px rgba(0, 0, 0, 0.35);
+  transition-duration: 0.08s;
+}
+
+.btn.pink,
+.pink {
+  background: var(--grad);
+  border-color: rgba(232, 192, 106, 0.45);
+  color: #ffffff;
+  box-shadow: 0 6px 20px rgba(63, 107, 234, 0.35);
+}
+
+.btn.pink:hover:not(:disabled),
+.pink:hover:not(:disabled) {
+  background: var(--grad);
+  filter: brightness(1.12);
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 10px 26px rgba(124, 63, 224, 0.48), 0 0 16px rgba(232, 192, 106, 0.28);
+}
+
+.btn.pink:active:not(:disabled),
+.pink:active:not(:disabled) {
+  transform: scale(0.92) translateY(1px);
+  filter: brightness(0.96);
+}
+
+.pill.on,
+.pill.on:hover {
+  background: linear-gradient(135deg, #f3d58b, #d9a93f);
+  border-color: #fff3c4;
+  color: #1a1440;
+  box-shadow: 0 6px 18px rgba(217, 169, 63, 0.42);
+  animation: pillPop 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes pillPop {
+  0% { transform: scale(0.9); }
+  55% { transform: scale(1.07); }
+  100% { transform: scale(1); }
+}
+
+.qty button {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border-radius: 9px;
+  display: inline-grid;
+  place-items: center;
+}
+
+.card {
+  transition:
+    transform 0.26s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.22s ease,
+    box-shadow 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: var(--gold);
+  box-shadow: 0 14px 32px rgba(124, 63, 224, 0.34), 0 0 16px rgba(232, 192, 106, 0.16);
+}
+
+.card:active {
+  transform: scale(0.985) translateY(-1px);
+  transition-duration: 0.09s;
+}
+
+.bump {
+  animation: novaBump 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes novaBump {
+  0% { transform: scale(1) rotate(0deg); }
+  35% { transform: scale(1.18) rotate(-3deg); }
+  70% { transform: scale(0.95) rotate(2deg); }
+  100% { transform: scale(1) rotate(0deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn,
+  .pill,
+  .qty button,
+  .card,
+  .bump {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+</style>
+</head>
+<body>
+<header><div class="bar"><span class="brand" id="logo"><i class="logo" aria-hidden="true"></i><span>NOVA <em>SHOP</em></span></span><button class="btn" id="cartBtn">ตะกร้า (<span id="cartN">0</span>)</button></div></header>
+<main>
+  <section class="hero">
+    <div><h1>เกมพาสและไอเทม Roblox ราคาชัดเจน</h1><p>เลือกของ ใส่ชื่อ Roblox ของคุณ แล้วโอนเงิน เราจะส่งของให้ในเกม</p>
+    <ol class="steps"><li>เลือกสินค้า</li><li>ใส่ชื่อ Roblox</li><li>โอนเงินแล้วส่งสลิป</li></ol></div>
+    <div class="logo big" role="img" aria-label="โลโก้ Nova Shop"></div>
+  </section>
+  <div class="pills" id="pills"></div>
+  <div class="grid" id="grid"></div>
+  <p class="note" id="status"></p>
+</main>
+
+<dialog id="cartD">
+  <div class="row sp"><h2>ตะกร้าของคุณ</h2><button class="btn" data-close>ปิด</button></div>
+  <ul id="cartList"></ul>
+  <div class="total"><span>รวม</span><span id="total">฿0</span></div>
+  <label>ชื่อ Roblox ของคุณ *<input id="rbx" placeholder="เช่น NovaPlayer123"></label>
+  <label>ช่องทางติดต่อกลับ (Discord / LINE / เบอร์โทร) *<input id="buyerContact" placeholder="เช่น Discord: nova#1234"></label>
+  <label>รายละเอียดเพิ่มเติมถึงร้าน *<textarea id="buyerNote" rows="2" placeholder="เช่น ไอดีสำรอง / เวลาที่สะดวกเข้าเกมรับของ / รายละเอียดเพิ่มเติม..."></textarea></label>
+  <div class="pills" id="payPills" style="margin:6px 0 0"></div>
+  <div class="bank" id="bank"></div>
+  <label>เลขอ้างอิงในสลิป *<input id="ref" placeholder="เลขอ้างอิงการโอนเงิน"></label>
+  <div class="row"><button class="btn pink" id="copyOrder">คัดลอกข้อความสั่งซื้อ</button><a class="btn" id="contact" target="_blank" rel="noopener" style="display:none;text-decoration:none"></a></div>
+  <p class="note" style="margin-top:8px">โอนเงินแล้วส่งข้อความสั่งซื้อพร้อมสลิปให้ร้าน เราจะยืนยันและส่งของให้</p>
+</dialog>
+
+<dialog id="adminD"><div id="adminBody"></div></dialog>
+<div id="toast" role="status"></div>
+
+<script>
+// ===== ตั้งค่า =====
+const CONFIG = {
+  cloudUrl: 'https://api.jsonbin.io/v3/b/6b07b41113d2c8610b131865',
+  readKey: '',          // ถ้าตั้ง Bin เป็น Private ใส่ Access Key แบบอ่านอย่างเดียว (ห้ามใส่ Master Key)
+  contactUrl: '',       // ลิงก์ LINE / Facebook / Discord ของร้าน ให้ลูกค้ากดส่งออเดอร์
+  contactLabel: 'ส่งออเดอร์ให้ร้าน'
+};
+
+const $ = s => document.querySelector(s);
+const esc = t => String(t ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const THB = n => '฿' + Number(n || 0).toLocaleString('th-TH');
+const get = k => { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } };
+const put = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+const P = (id, name, cat, price, stock, desc) => ({ id, name, cat, price, stock, desc, img: '' });
+const DEF = {
+  updatedAt: 0,
+  categories: ['เกมพาส', 'ผลถาวร', 'ไอเทมอนิเมะ'],
+  tm: { no: '0987488925', holder: 'ศิวศิลป์ โพธิ์ปฐม', qr: '' },
+  bank: { name: 'ธนาคารกสิกรไทย (KBANK)', no: '000-0-00000-0', holder: 'ศิวศิลป์ โพธิ์ปฐม', qr: '' },
+  products: [
+    P('p1', 'ผล Kitsune ถาวร', 'ผลถาวร', 1190, 5, 'ผลจิ้งจอกเก้าหางระดับ Mythical ถาวร'),
+    P('p2', 'ผล Dragon ถาวร', 'ผลถาวร', 1390, 4, 'ผลมังกรระดับสูงสุด ถาวร'),
+    P('p3', 'ผล Leopard ถาวร', 'ผลถาวร', 890, 6, 'ผลเสือดาวความเร็วสูง ใช้งานถาวร'),
+    P('p4', 'ผล Buddha ถาวร', 'ผลถาวร', 490, 12, 'ผลพระยอดนิยมสำหรับฟาร์มเลเวล'),
+    P('p5', 'ผล Portal ถาวร', 'ผลถาวร', 590, 9, 'ผลประตูวาร์ปข้ามเกาะรวดเร็ว'),
+    P('p6', 'เกมพาส Dark Blade', 'เกมพาส', 379, 15, 'ดาบมืดระดับตำนาน ส่งเข้าตัวละคร'),
+    P('p7', 'เกมพาส Fruit Notifier', 'เกมพาส', 790, 7, 'แจ้งเตือนตำแหน่งผลปีศาจในเซิร์ฟเวอร์'),
+    P('p8', 'เกมพาส 2x Mastery + 2x Money', 'เกมพาส', 269, 20, 'คูณค่าความชำนาญและเงินเบรี 2 เท่า'),
+    P('p9', 'กล่องสุ่ม Mythical Box', 'ไอเทมอนิเมะ', 149, 25, 'ลุ้นรับเกมพาสและผลถาวรระดับ Mythical')
+  ]
+};
+let D = get('nova_data') || DEF, cart = get('nova_cart') || {}, cat = 'ทั้งหมด', admin = false, pendingImg = '', pendingQr = '', pendingTm = '', pay = 'tm', clicks = [];
+const ico = { 'เกมพาส': '🎫', 'ผลถาวร': '🍎', 'ไอเทมอนิเมะ': '🎁' };
+
+function toast(m) { const t = $('#toast'); t.textContent = m; t.style.display = 'block'; clearTimeout(toast.t); toast.t = setTimeout(() => t.style.display = 'none', 3500); }
+
+// ===== ร้านค้า =====
+function render() {
+  $('#pills').innerHTML = ['ทั้งหมด', ...D.categories].map(c => `<button class="pill${c === cat ? ' on' : ''}" data-cat="${esc(c)}">${esc(c)}</button>`).join('');
+  const list = D.products.filter(p => cat === 'ทั้งหมด' || p.cat === cat);
+  $('#grid').innerHTML = list.length ? list.map(card).join('') : '<p class="note">ยังไม่มีสินค้าในหมวดนี้</p>';
+  cartUI();
+}
+function card(p) {
+  const out = p.stock <= 0;
+  return `<article class="card"><div class="pic">${p.img ? `<img src="${esc(p.img)}" alt="" loading="lazy">` : `<span>${ico[p.cat] || '✦'}</span>`}</div>
+  <h3>${esc(p.name)}</h3><p>${esc(p.desc)}</p>
+  <div class="foot"><span class="price">${THB(p.price)}</span><button class="btn pink" data-add="${esc(p.id)}"${out ? ' disabled' : ''}>${out ? 'หมด' : 'ใส่ตะกร้า'}</button></div>
+  <small>${out ? 'สินค้าหมด' : 'เหลือ ' + p.stock + ' ชิ้น'}</small></article>`;
+}
+const items = () => Object.entries(cart).map(([id, q]) => ({ p: D.products.find(x => x.id === id), q })).filter(i => i.p);
+const total = () => items().reduce((s, i) => s + i.p.price * i.q, 0);
+function cartUI() {
+  const it = items();
+  $('#cartN').textContent = it.reduce((s, i) => s + i.q, 0);
+  $('#cartList').innerHTML = it.length ? it.map(({ p, q }) => `<li><span>${esc(p.name)}</span><span class="qty"><button data-dec="${esc(p.id)}" aria-label="ลดจำนวน">−</button>${q}<button data-add="${esc(p.id)}" aria-label="เพิ่มจำนวน">+</button></span><b>${THB(p.price * q)}</b></li>`).join('') : '<li class="note">ตะกร้ายังว่าง เลือกสินค้าที่ต้องการก่อนได้เลย</li>';
+  $('#total').textContent = THB(total());
+  const tm = D.tm || DEF.tm, b = D.bank || DEF.bank, isTm = pay === 'tm', a = isTm ? tm : b;
+  $('#payPills').innerHTML = [['tm', '🟠 TrueMoney Wallet'], ['bank', '🏦 โอนผ่านธนาคาร']].map(([k, l]) => `<button type="button" class="pill${pay === k ? ' on' : ''}" data-pay="${k}">${l}</button>`).join('');
+  $('#bank').innerHTML = `<b>${isTm ? 'TrueMoney Wallet' : esc(b.name)}</b><br>${isTm ? 'เบอร์' : 'เลขบัญชี'} <b>${esc(a.no)}</b> <button type="button" class="btn" style="padding:2px 10px;box-shadow:none" data-copy="${esc(a.no)}">คัดลอก</button><br>${esc(a.holder)}${a.qr ? `<img src="${esc(a.qr)}" alt="QR รับเงิน">` : ''}`;
+  const c = $('#contact'); if (CONFIG.contactUrl) { c.href = CONFIG.contactUrl; c.textContent = CONFIG.contactLabel; c.style.display = ''; }
+}
+function add(id) {
+  const p = D.products.find(x => x.id === id); if (!p) return;
+  if ((cart[id] || 0) >= p.stock) return toast('สินค้าชิ้นนี้เหลือไม่พอ');
+  cart[id] = (cart[id] || 0) + 1; put('nova_cart', cart); cartUI();
+  const cb = $('#cartBtn'); cb.classList.remove('bump'); void cb.offsetWidth; cb.classList.add('bump');
+}
+function dec(id) { if (--cart[id] <= 0) delete cart[id]; put('nova_cart', cart); cartUI(); }
+function orderText() {
+  const ch = pay === 'tm' ? 'TrueMoney Wallet' : 'โอนผ่านธนาคาร';
+  const note = $('#buyerNote').value.trim();
+  return `สั่งซื้อ Nova Shop\nชื่อ Roblox: ${$('#rbx').value.trim()}\nติดต่อกลับ: ${$('#buyerContact').value.trim()}\nรายละเอียดเพิ่มเติม: ${note}\nช่องทางชำระ: ${ch}\nเลขอ้างอิง: ${$('#ref').value.trim()}\n` + items().map(({ p, q }) => `- ${p.name} x${q} = ${THB(p.price * q)}`).join('\n') + `\nรวม ${THB(total())}\n(แนบสลิปโอนเงินด้วย)`;
+}
+async function copyOrder() {
+  if (!items().length) return toast('ตะกร้ายังว่าง');
+  if (!$('#rbx').value.trim() || !$('#buyerContact').value.trim() || !$('#buyerNote').value.trim() || !$('#ref').value.trim()) return toast('กรุณากรอกชื่อ Roblox ช่องทางติดต่อ รายละเอียดเพิ่มเติม และเลขอ้างอิงให้ครบ');
+  try { await navigator.clipboard.writeText(orderText()); toast('คัดลอกข้อความสั่งซื้อแล้ว ส่งให้ร้านพร้อมสลิปได้เลย'); }
+  catch (e) { prompt('คัดลอกข้อความนี้ส่งให้ร้าน', orderText()); }
+}
+
+// ===== โหลดข้อมูลจาก Cloud =====
+async function load() {
+  if (admin) return;
+  try {
+    const r = await fetch(CONFIG.cloudUrl, { cache: 'no-store', headers: CONFIG.readKey ? { 'X-Access-Key': CONFIG.readKey } : {} });
+    if (!r.ok) throw 0;
+    const j = await r.json(), d = j.record || j;
+    if (Array.isArray(d.products) && d.updatedAt !== D.updatedAt) { D = d; put('nova_data', D); render(); }
+    $('#status').textContent = '';
+  } catch (e) { $('#status').textContent = 'โหลดข้อมูลล่าสุดไม่ได้ กำลังแสดงข้อมูลที่บันทึกไว้ในเครื่อง'; }
+}
+
+// ===== แอดมิน =====
+async function hash(p) {
+  try { const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('nova:' + p)); return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join(''); }
+  catch (e) { return 'p:' + p; }
+}
+function openAdmin() {
+  const first = !localStorage.getItem('nova_pw');
+  if (admin) return adminView();
+  $('#adminBody').innerHTML = `<form id="loginF"><h2>เข้าสู่ระบบแอดมิน</h2><p class="note">${first ? 'ตั้งรหัสผ่านแอดมินสำหรับเครื่องนี้ (อย่างน้อย 6 ตัวอักษร)' : 'กรอกรหัสผ่านแอดมิน'}</p><input id="pw" type="password" required autocomplete="current-password"><div class="row"><button type="button" class="btn" data-close>ปิด</button><button class="btn pink">เข้าสู่ระบบ</button></div></form>`;
+  $('#adminD').showModal();
+}
+function adminView() {
+  const k = localStorage.getItem('nova_key') || '', b = D.bank || DEF.bank, tm = D.tm || DEF.tm;
+  $('#adminBody').innerHTML = `
+  <div class="row sp"><h2>จัดการร้าน</h2><span><button class="btn" data-out>ออกจากระบบ</button> <button class="btn" data-close>ปิด</button></span></div>
+  <form id="prodF" class="panel"><h3 id="pfT">เพิ่มสินค้า</h3><input type="hidden" id="pid">
+    <label>ชื่อสินค้า<input id="pn" required></label>
+    <label>หมวดหมู่<select id="pc">${D.categories.map(c => `<option>${esc(c)}</option>`).join('')}</select></label>
+    <div class="two"><label>ราคา (บาท)<input id="pp" type="number" min="0" required></label><label>จำนวนคงเหลือ<input id="ps" type="number" min="0" required></label></div>
+    <label>รายละเอียด<input id="pd"></label>
+    <label>รูปสินค้า (ไม่ใส่ก็ได้)<input id="pi" type="file" accept="image/*"></label>
+    <div class="row"><button class="btn pink">บันทึกสินค้า</button><button type="reset" class="btn" data-reset>ล้างฟอร์ม</button></div></form>
+  <div class="panel"><h3>สินค้าทั้งหมด (${D.products.length})</h3><ul>${D.products.map(p => `<li><span>${esc(p.name)}<br><small>${THB(p.price)} · เหลือ ${p.stock}</small></span><span><button class="btn" data-edit="${esc(p.id)}">แก้ไข</button> <button class="btn" data-del="${esc(p.id)}">ลบ</button></span></li>`).join('')}</ul></div>
+  <form id="catF" class="panel"><h3>หมวดหมู่</h3><label>พิมพ์ชื่อหมวด คั่นด้วยจุลภาค<input id="cats" value="${esc(D.categories.join(', '))}"></label><button class="btn pink">บันทึกหมวดหมู่</button></form>
+  <form id="tmF" class="panel"><h3>TrueMoney Wallet (ช่องทางหลัก)</h3>
+    <label>เบอร์วอลเล็ต<input id="tno" value="${esc(tm.no)}"></label><label>ชื่อบัญชี<input id="th" value="${esc(tm.holder)}"></label>
+    <label>รูป QR TrueMoney (ไม่ใส่ก็ได้)<input id="tq" type="file" accept="image/*"></label><button class="btn pink">บันทึก TrueMoney</button></form>
+  <form id="bankF" class="panel"><h3>บัญชีธนาคาร</h3>
+    <label>ธนาคาร<input id="bn" value="${esc(b.name)}"></label><label>เลขบัญชี<input id="bno" value="${esc(b.no)}"></label><label>ชื่อบัญชี<input id="bh" value="${esc(b.holder)}"></label>
+    <label>รูป QR รับเงิน (ไม่ใส่ก็ได้)<input id="bq" type="file" accept="image/*"></label><button class="btn pink">บันทึกบัญชี</button></form>
+  <div class="panel"><h3>เผยแพร่ให้ลูกค้า</h3><p class="note">ทุกครั้งที่บันทึก ระบบจะเผยแพร่ให้อัตโนมัติ ลูกค้าจะเห็นภายใน 1 นาที</p>
+    <label>JSONBin API Key (เก็บในเครื่องนี้เท่านั้น)<input id="key" type="password" value="${esc(k)}" autocomplete="off"></label>
+    <button class="btn pink" id="pubB">เผยแพร่ตอนนี้</button><p class="note" id="pubMsg"></p></div>`;
+  $('#adminD').showModal();
+}
+function compress(file, max, mime, q) {
+  return new Promise(res => {
+    const fr = new FileReader();
+    fr.onload = () => {
+      const im = new Image();
+      im.onload = () => {
+        const r = Math.min(1, max / Math.max(im.width, im.height)), c = document.createElement('canvas');
+        c.width = Math.round(im.width * r); c.height = Math.round(im.height * r);
+        const x = c.getContext('2d'); if (mime === 'image/jpeg') { x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); }
+        x.drawImage(im, 0, 0, c.width, c.height); res(c.toDataURL(mime, q));
+      };
+      im.onerror = () => res(''); im.src = fr.result;
+    };
+    fr.readAsDataURL(file);
+  });
+}
+async function publish() {
+  const ke = $('#key'); if (ke && ke.value.trim()) localStorage.setItem('nova_key', ke.value.trim());
+  const key = (localStorage.getItem('nova_key') || '').trim(), msg = t => { const m = $('#pubMsg'); if (m) m.textContent = t; toast(t); };
+  if (!key) return msg('ยังไม่ได้ใส่ JSONBin API Key ในหน้าแอดมิน ลูกค้าจะยังไม่เห็นการแก้ไข');
+  try {
+    const body = JSON.stringify(D), url = CONFIG.cloudUrl.replace(/\/(latest|\d+)$/, '');
+    const send = h => fetch(url, { method: 'PUT', headers: { 'Content-Type': 'application/json', 'X-Bin-Versioning': 'false', ...h }, body });
+    let r = await send({ 'X-Master-Key': key });
+    if (r.status === 401 || r.status === 403) r = await send({ 'X-Access-Key': key });
+    if (r.status === 413) return msg('ข้อมูลใหญ่เกินไป ลองลดจำนวนหรือขนาดรูปสินค้า');
+    if (r.status === 401 || r.status === 403) return msg('API Key ไม่ถูกต้องหรือไม่มีสิทธิ์เขียน');
+    if (!r.ok) return msg('เผยแพร่ไม่สำเร็จ (รหัส ' + r.status + ')');
+    msg('เผยแพร่แล้ว ลูกค้าจะเห็นข้อมูลใหม่ภายใน 1 นาที');
+  } catch (e) { msg('เชื่อมต่อ JSONBin ไม่ได้ ตรวจอินเทอร์เน็ตแล้วลองใหม่'); }
+}
+function commit() { D.updatedAt = Date.now(); put('nova_data', D); render(); adminView(); publish(); }
+
+// ===== เหตุการณ์ =====
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-add],[data-dec],[data-cat],[data-edit],[data-del],[data-close],[data-out],#pubB,#cartBtn,#copyOrder,#logo,[data-reset],[data-pay],[data-copy]');
+  if (!t) return;
+  if (t.id === 'cartBtn') return $('#cartD').showModal();
+  if (t.id === 'copyOrder') return copyOrder();
+  if (t.id === 'pubB') return publish();
+  if (t.id === 'logo') { const n = Date.now(); clicks = clicks.filter(x => n - x < 3000); clicks.push(n); if (clicks.length >= 5) { clicks = []; openAdmin(); } return; }
+  const d = t.dataset;
+  if (d.add) add(d.add);
+  else if (d.pay) { pay = d.pay; cartUI(); }
+  else if (d.copy) navigator.clipboard.writeText(d.copy).then(() => toast('คัดลอกแล้ว')).catch(() => prompt('คัดลอกเลขนี้', d.copy));
+  else if (d.dec) dec(d.dec);
+  else if (d.cat) { cat = d.cat; render(); }
+  else if ('close' in d) t.closest('dialog').close();
+  else if ('out' in d) { admin = false; $('#adminD').close(); toast('ออกจากระบบแอดมินแล้ว'); load(); }
+  else if ('reset' in d) { pendingImg = ''; $('#pfT').textContent = 'เพิ่มสินค้า'; $('#pid').value = ''; }
+  else if (d.edit) {
+    const p = D.products.find(x => x.id === d.edit); if (!p) return;
+    $('#pid').value = p.id; $('#pn').value = p.name; $('#pc').value = p.cat; $('#pp').value = p.price; $('#ps').value = p.stock; $('#pd').value = p.desc;
+    $('#pfT').textContent = 'แก้ไขสินค้า'; pendingImg = ''; $('#prodF').scrollIntoView({ behavior: 'smooth' });
+  } else if (d.del) {
+    if (!confirm('ลบสินค้านี้ออกจากร้าน?')) return;
+    D.products = D.products.filter(x => x.id !== d.del); delete cart[d.del]; put('nova_cart', cart); commit();
+  }
+});
+document.addEventListener('change', async e => {
+  if (e.target.id === 'pi' && e.target.files[0]) pendingImg = await compress(e.target.files[0], 360, 'image/jpeg', 0.65);
+  if (e.target.id === 'tq' && e.target.files[0]) pendingTm = await compress(e.target.files[0], 480, 'image/png');
+  if (e.target.id === 'bq' && e.target.files[0]) pendingQr = await compress(e.target.files[0], 480, 'image/png');
+});
+document.addEventListener('submit', async e => {
+  e.preventDefault();
+  const id = e.target.id;
+  if (id === 'loginF') {
+    const pw = $('#pw').value, saved = localStorage.getItem('nova_pw');
+    if (!saved) { if (pw.length < 6) return toast('รหัสผ่านต้องมีอย่างน้อย 6 ตัวอักษร'); localStorage.setItem('nova_pw', await hash(pw)); }
+    else if ((await hash(pw)) !== saved) return toast('รหัสผ่านไม่ถูกต้อง');
+    admin = true; adminView();
+  } else if (id === 'prodF') {
+    const pid = $('#pid').value, old = D.products.find(x => x.id === pid);
+    const p = { id: pid || 'p' + Date.now(), name: $('#pn').value.trim(), cat: $('#pc').value, price: +$('#pp').value, stock: +$('#ps').value, desc: $('#pd').value.trim(), img: pendingImg || (old ? old.img : '') };
+    old ? D.products[D.products.indexOf(old)] = p : D.products.push(p);
+    pendingImg = ''; commit();
+  } else if (id === 'catF') {
+    const c = $('#cats').value.split(',').map(x => x.trim()).filter(Boolean);
+    if (!c.length) return toast('ต้องมีอย่างน้อย 1 หมวดหมู่');
+    D.categories = c; D.products.forEach(p => { if (!c.includes(p.cat)) p.cat = c[0]; }); commit();
+  } else if (id === 'tmF') {
+    D.tm = { no: $('#tno').value.trim(), holder: $('#th').value.trim(), qr: pendingTm || (D.tm && D.tm.qr) || '' };
+    pendingTm = ''; commit();
+  } else if (id === 'bankF') {
+    D.bank = { name: $('#bn').value.trim(), no: $('#bno').value.trim(), holder: $('#bh').value.trim(), qr: pendingQr || (D.bank && D.bank.qr) || '' };
+    pendingQr = ''; commit();
+  }
+});
+if (location.hash === '#admin') setTimeout(openAdmin, 300);
+window.addEventListener('hashchange', () => { if (location.hash === '#admin') openAdmin(); });
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') load(); });
+render(); load(); setInterval(load, 60000);
+</script>
+</body>
+</html>
